@@ -77,13 +77,13 @@ createApp({
       saveDate.value = true;
       play();
       changedAt = Date.now();
-      timer = setTimeout(skip, 6000);
+      timer = setTimeout(skip, 4000);
     };
 
     // tap, scroll or swipe goes to the next screen
     const next = () => {
       // one long scroll must not jump over two screens
-      if (Date.now() - changedAt < 1600) return;
+      if (Date.now() - changedAt < 600) return;
       if (!open.value) start();
       else if (saveDate.value) skip();
     };
