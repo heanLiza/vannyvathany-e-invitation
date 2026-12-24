@@ -204,8 +204,3 @@ iframe { width: 100%; height: 240px; margin-bottom: 12px; border: 0; border-radi
 @keyframes fade { from { opacity: 0; } }
 @keyframes flash { from { opacity: 1; } to { opacity: 0; transform: scale(1.6); } }
 @keyframes hint { 0%, 100% { opacity: 0; visibility: hidden; } 15%, 75% { opacity: 1; translate: 0 -14px; } 45% { translate: 0 14px; } }
-
-@media (prefers-reduced-motion: reduce) {
-  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .hint { display: none; }
-}

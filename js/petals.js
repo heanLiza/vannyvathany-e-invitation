@@ -1,7 +1,5 @@
 // Falling petals, gold sparkles and flying birds
 (() => {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
   const canvas = document.querySelector('canvas');
   const ctx = canvas.getContext('2d');
   const random = Math.random;
